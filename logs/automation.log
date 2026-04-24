@@ -1,0 +1,14 @@
+2026-03-06 17:56:29 INFO  factory.DriverFactory - Launching Chrome Browser
+2026-03-06 17:56:32 INFO  tests.FlightTests - Starting Flight Search Test
+2026-03-06 17:57:48 INFO  factory.DriverFactory - Launching Chrome Browser
+2026-03-06 17:57:52 INFO  tests.FlightTests - Starting Flight Search Test
+2026-03-06 18:05:10 INFO  factory.DriverFactory - Launching Chrome Browser
+2026-03-06 18:05:14 INFO  tests.FlightTests - Starting Flight Search Test
+2026-03-06 18:11:30 INFO  factory.DriverFactory - Launching Chrome Browser
+2026-03-06 18:11:40 INFO  tests.FlightTests - Starting Flight Search Test
+2026-03-06 18:18:21 INFO  factory.DriverFactory - Launching FireFoxDriver Browser
+2026-03-06 18:18:30 INFO  tests.FlightTests - Starting Flight Search Test
+2026-03-06 19:13:06 INFO  factory.DriverFactory - Launching Chrome Browser
+2026-03-06 19:13:11 INFO  tests.FlightTests - Starting Flight Search Test
+2026-03-06 19:15:31 INFO  factory.DriverFactory - Launching Chrome Browser
+2026-03-06 19:15:34 INFO  tests.FlightTests - Starting Flight Search Test
